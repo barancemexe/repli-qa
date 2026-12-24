@@ -61,4 +61,4 @@ Kod, klipler, sorular ve bu belge **Claude Code** ile hazırlandı. Geliştirme 
 3. **Yanlış transkript:** Türkçe ses "de-esser" sözcüğünü okuyamadığı için ajan ekrandaki yazıyı da okunuşuyla yazmıştı. Yazım ile okunuş ayrıldı.
 4. **Kaymış demo sesi:** İlk demo kaydında görüntü sesten yarım saniyeden fazla öndeydi. Kare kare kontrolde görüldü ve kayıt yenilendi.
 
-**Öğrencinin kendi yakaladığı hatalar:** _(teslimden önce öğrenci dolduracak)_
+Bu dört hatayı öğrenci değil, testler ve ajanın kendi kontrolleri yakaladı. Klipler insan kulağıyla ayrıca denetlenmedi.
